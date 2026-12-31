@@ -7,5 +7,6 @@ Daily DSA practice in C++ — 2 LeetCode problems every day, building from Easy 
 | 1 (27 Dec 2026) | 1. Two Sum, 242. Valid Anagram | Easy |
 | 2 (28 Dec 2026) | 217. Contains Duplicate, 20. Valid Parentheses | Easy |
 | 3 (30 Dec 2026) | 121. Best Time to Buy and Sell Stock, 125. Valid Palindrome | Easy |
+| 4 (31 Dec 2026) | 704. Binary Search, 206. Reverse Linked List | Easy |
 
 Solutions are organised by difficulty (`easy/`, `medium/`, `hard/`), each with the approach and time/space complexity noted at the top of the file.
